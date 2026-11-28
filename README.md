@@ -2,7 +2,7 @@
 
 React · Next.js · TypeScript
 
-## Peta Gua
+
 
 <p>
   <a href="https://nexora-dashboardsaas.netlify.app/"><img src="assets/nexora.svg" width="270" alt="Nexora, konsep workspace AI. Lihat demo."></a>
