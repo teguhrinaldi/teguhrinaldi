@@ -466,54 +466,19 @@
 <rect x="398" y="105" width="2" height="2" fill="#72cdb5"/>
 <rect x="400" y="105" width="2" height="2" fill="#72cdb5"/>
 <rect x="398" y="107" width="2" height="2" fill="#72cdb5"/>
-<rect x="303" y="66" width="2" height="2" fill="#e88d55"/>
-<rect x="305" y="66" width="2" height="2" fill="#e88d55"/>
-<rect x="307" y="66" width="2" height="2" fill="#e88d55"/>
-<rect x="309" y="68" width="2" height="2" fill="#e88d55"/>
-<rect x="303" y="70" width="2" height="2" fill="#2b233d"/>
-<rect x="305" y="70" width="2" height="2" fill="#2b233d"/>
-<rect x="307" y="70" width="2" height="2" fill="#2b233d"/>
-<rect x="309" y="70" width="2" height="2" fill="#2b233d"/>
-<rect x="301" y="72" width="2" height="2" fill="#2b233d"/>
-<rect x="303" y="72" width="2" height="2" fill="#fff2ca"/>
-<rect x="305" y="72" width="2" height="2" fill="#fff2ca"/>
-<rect x="307" y="72" width="2" height="2" fill="#fff2ca"/>
-<rect x="309" y="72" width="2" height="2" fill="#fff2ca"/>
-<rect x="311" y="72" width="2" height="2" fill="#2b233d"/>
-<rect x="299" y="74" width="2" height="2" fill="#2b233d"/>
-<rect x="301" y="74" width="2" height="2" fill="#2b233d"/>
-<rect x="303" y="74" width="2" height="2" fill="#fff2ca"/>
-<rect x="305" y="74" width="2" height="2" fill="#534578"/>
-<rect x="307" y="74" width="2" height="2" fill="#fff2ca"/>
-<rect x="309" y="74" width="2" height="2" fill="#534578"/>
-<rect x="311" y="74" width="2" height="2" fill="#fff2ca"/>
-<rect x="301" y="76" width="2" height="2" fill="#2b233d"/>
-<rect x="303" y="76" width="2" height="2" fill="#fff2ca"/>
-<rect x="305" y="76" width="2" height="2" fill="#fff2ca"/>
-<rect x="307" y="76" width="2" height="2" fill="#fff2ca"/>
-<rect x="309" y="76" width="2" height="2" fill="#fff2ca"/>
-<rect x="311" y="76" width="2" height="2" fill="#2b233d"/>
-<rect x="303" y="78" width="2" height="2" fill="#2b233d"/>
-<rect x="305" y="78" width="2" height="2" fill="#62ad9b"/>
-<rect x="307" y="78" width="2" height="2" fill="#62ad9b"/>
-<rect x="309" y="78" width="2" height="2" fill="#2b233d"/>
-<rect x="301" y="80" width="2" height="2" fill="#2b233d"/>
-<rect x="303" y="80" width="2" height="2" fill="#62ad9b"/>
-<rect x="305" y="80" width="2" height="2" fill="#62ad9b"/>
-<rect x="307" y="80" width="2" height="2" fill="#62ad9b"/>
-<rect x="309" y="80" width="2" height="2" fill="#62ad9b"/>
-<rect x="311" y="80" width="2" height="2" fill="#2b233d"/>
-<rect x="301" y="82" width="2" height="2" fill="#2b233d"/>
-<rect x="303" y="82" width="2" height="2" fill="#62ad9b"/>
-<rect x="305" y="82" width="2" height="2" fill="#62ad9b"/>
-<rect x="307" y="82" width="2" height="2" fill="#2b233d"/>
-<rect x="309" y="82" width="2" height="2" fill="#2b233d"/>
-<rect x="303" y="84" width="2" height="2" fill="#2b233d"/>
-<rect x="309" y="84" width="2" height="2" fill="#2b233d"/>
-<rect x="301" y="86" width="2" height="2" fill="#2b233d"/>
-<rect x="303" y="86" width="2" height="2" fill="#2b233d"/>
-<rect x="309" y="86" width="2" height="2" fill="#2b233d"/>
-<rect x="311" y="86" width="2" height="2" fill="#2b233d"/>
+<g id="teguh-sprite" transform="translate(297 66) scale(2)">
+  <!-- Hair silhouette and one square highlight. -->
+  <path fill="#211b29" d="M2 0h4v1h1v1h1v1H7v2H6v1H2V5H1V1h1z"/>
+  <rect x="4" y="1" width="1" height="1" fill="#463448"/>
+  <!-- A minimal face and two orange lenses. -->
+  <rect x="3" y="2" width="3" height="4" fill="#f2d4b7"/>
+  <path fill="#b33f22" d="M2 3h5v2H5V4H4v1H2z"/>
+  <path fill="#ff892c" d="M2 3h5v1H2zM2 4h1v1H2zM5 4h1v1H5z"/>
+  <!-- Black jacket and running pose. -->
+  <path fill="#191724" d="M3 6h3v1h1v2H6v2H4v-1h1V9H3v1H2v1H0v-1h1V8h1V7h1z"/>
+  <path fill="#3b3145" d="M3 6h2v1H3zM3 7h1v2H3zM5 7h1v1H5z"/>
+  <path fill="#f2d4b7" d="M7 7h1v1H7zM0 8h1v1H0z"/>
+</g>
 <rect x="275" y="131" width="2" height="2" fill="#a0444c"/>
 <rect x="275" y="133" width="2" height="2" fill="#ffae56"/>
 <rect x="271" y="135" width="2" height="2" fill="#a0444c"/>
