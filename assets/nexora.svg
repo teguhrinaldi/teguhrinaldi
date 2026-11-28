@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="104" viewBox="0 0 280 104" role="img" aria-label="Nexora, Konsep workspace AI. Lihat demo.">
-  <title>Nexora, Konsep workspace AI. Lihat demo.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="104" viewBox="0 0 280 104" role="img" aria-label="Nexora, Konsep workspace AI. Lihat repo.">
+  <title>Nexora, Konsep workspace AI. Lihat repo.</title>
   <g shape-rendering="crispEdges">
     <path fill="#4b3b51" d="M0 0h280v104H0z"/>
     <path fill="#2e243a" d="M1 1h278v102H1z"/>
@@ -49,7 +49,7 @@
   <g font-family="system-ui, sans-serif">
     <text x="68" y="33" font-size="18" font-weight="700" fill="#fff1d5">Nexora</text>
     <text x="68" y="54" font-size="14" fill="#cfbcd0">Konsep workspace AI</text>
-    <text x="68" y="84" font-size="14" font-weight="700" fill="#ffc091">Lihat demo</text>
+    <text x="68" y="84" font-size="14" font-weight="700" fill="#ffc091">Lihat repo</text>
   </g>
-  <path d="M151 82l7-7m-5 0h5v5" fill="none" stroke="#ffc091" stroke-width="1.6"/>
+  <path d="M147 82l7-7m-5 0h5v5" fill="none" stroke="#ffc091" stroke-width="1.6"/>
 </svg>

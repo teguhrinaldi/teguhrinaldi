@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="104" viewBox="0 0 280 104" role="img" aria-label="Portfolio Nuxt, website utama Teguh Rinaldi. Lihat repo.">
+  <title>Portfolio Nuxt, website utama Teguh Rinaldi. Lihat repo.</title>
+  <g shape-rendering="crispEdges">
+    <path fill="#4b3b51" d="M0 0h280v104H0z"/>
+    <path fill="#2e243a" d="M1 1h278v102H1z"/>
+    <path fill="#ef8a5a" d="M1 1h4v102H1z"/>
+    <path fill="#463044" d="M15 13h43v43H15z"/>
+    <path fill="#ffb682" fill-rule="evenodd" d="M23 24h27v21H23zM26 30v12h21V30z"/>
+    <path fill="#463044" d="M26 26h3v2h-3zM31 26h3v2h-3z"/>
+    <path fill="#ffb682" d="M29 36h3v3h-3zM32 33h3v3h-3zM35 36h3v3h-3zM41 33h3v6h-3z"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <text x="68" y="33" font-size="18" font-weight="700" fill="#fff1d5">Portfolio Nuxt</text>
+    <text x="68" y="54" font-size="14" fill="#cfbcd0">Website utama</text>
+    <text x="68" y="84" font-size="14" font-weight="700" fill="#ffc091">Lihat repo</text>
+  </g>
+  <path d="M147 82l7-7m-5 0h5v5" fill="none" stroke="#ffc091" stroke-width="1.6"/>
+</svg>
