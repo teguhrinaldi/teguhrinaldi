@@ -3,13 +3,13 @@
 React · Next.js · TypeScript
 
 <p>
-  <a href="https://github.com/teguhrinaldi/Portfolio_nuxt"><img src="assets/portfolio.svg" width="270" alt="Portfolio Nuxt, Teguh Rinaldi’s personal website. View repository."></a>
-  <a href="https://github.com/teguhrinaldi/peopleOS"><img src="assets/peopleos.svg" width="270" alt="PeopleOS, workforce and HR management app. View repository."></a>
+  <a href="https://github.com/teguhrinaldi/Portfolio_nuxt"><img src="https://github.com/teguhrinaldi/teguhrinaldi/raw/refs/heads/main/assets/portfolio.svg" width="270" alt="Portfolio Nuxt, Teguh Rinaldi’s personal website. View repository."></a>
+  <a href="https://github.com/teguhrinaldi/peopleOS"><img src="https://github.com/teguhrinaldi/teguhrinaldi/raw/refs/heads/main/assets/peopleos.svg" width="270" alt="PeopleOS, workforce and HR management app. View repository."></a>
 </p>
 
 <p>
-  <a href="https://github.com/teguhrinaldi/Inspectly"><img src="assets/inspectly.svg" width="270" alt="Inspectly, inspection and reporting app. View repository."></a>
-  <a href="https://github.com/teguhrinaldi/NEXORA"><img src="assets/nexora.svg" width="270" alt="Nexora, AI workspace concept. View repository."></a>
+  <a href="https://github.com/teguhrinaldi/Inspectly"><img src="https://github.com/teguhrinaldi/teguhrinaldi/raw/refs/heads/main/assets/inspectly.svg" width="270" alt="Inspectly, inspection and reporting app. View repository."></a>
+  <a href="https://github.com/teguhrinaldi/NEXORA"><img src="https://github.com/teguhrinaldi/teguhrinaldi/raw/refs/heads/main/assets/nexora.svg" width="270" alt="Nexora, AI workspace concept. View repository."></a>
 </p>
 
 ## Project catalog
