@@ -1,4 +1,4 @@
-![Teguh Rinaldi, frontend developer. Karakter piksel melompat di atas platform batu di Gua Bara.](assets/gua-bara.svg)
+![Teguh Rinaldi, Software Engineer. Karakter piksel melompat di atas platform batu di Gua Bara.](assets/gua-bara.svg)
 
 React · Next.js · TypeScript
 
